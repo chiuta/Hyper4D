@@ -3,7 +3,7 @@
   "slug": "hyper4d",
   "name": "Hyper4D",
   "version": "2.3.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Explorator interactiv de geometrie în a patra dimensiune: secțiuni ale hipercorpurilor și proiecții ale politopilor regulați.",
   "egress": [],
   "permissions": [
@@ -13,8 +13,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 845360,
-  "sha256": "9817c2ecde39b3fc0866028f5d9b9cea22dfad25a72d56dae2ccdfc84c463ed1",
+  "sizeBytes": 845420,
+  "sha256": "c9fd791627d1c174fd0964d84f72ac09676d38111df90b7da13457cdbbadae2f",
   "csp": {
     "present": true,
     "directives": {
@@ -28,7 +28,8 @@
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
