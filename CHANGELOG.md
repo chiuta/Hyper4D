@@ -1,5 +1,9 @@
 # Jurnal de modificări — Hyper4D
 
+## Nelansat
+
+- Nou: „Salvează PNG” pentru secțiuni (curbe) și politopi — același SVG, cu stilurile copiate, desenat local pe un canvas (2×), fără rețea; text în 8 limbi; test nou `tests/export-png.test.mjs`. Versiunea aplicației nu s-a schimbat.
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
