@@ -119,7 +119,7 @@ fff-kit 1.1.2: PBKDF2 with 600,000 iterations, anti-clickjacking protection.
 
 ## License
 
-MIT for the app's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
+Apache-2.0 for the app's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
 
 ## Author
 

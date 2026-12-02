@@ -119,7 +119,7 @@ fff-kit 1.1.2: PBKDF2 600 000 iterații, protecție anti-clickjacking.
 
 ## Licență
 
-MIT pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
 ## Autor
 
@@ -127,6 +127,6 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf.
 
 ## Rezumat
 
-Hyper4D este un explorator SVG/JavaScript într-un singur fișier al geometriei în patru dimensiuni: secțiuni prin hipersfere, hiperconuri, hipercilindri, tesseract oblic și altele, plus proiecții rotative 4D–3D–2D ale politopilor regulați (5-celule până la 120-celule), duoprisme și piramide. 8 limbi de interfață, fără stocare, fără rețea. Licență MIT.
+Hyper4D este un explorator SVG/JavaScript într-un singur fișier al geometriei în patru dimensiuni: secțiuni prin hipersfere, hiperconuri, hipercilindri, tesseract oblic și altele, plus proiecții rotative 4D–3D–2D ale politopilor regulați (5-celule până la 120-celule), duoprisme și piramide. 8 limbi de interfață, fără stocare, fără rețea. Licență Apache-2.0.
 
 Noutăți în 1.1.0 (Politopi): export OBJ al proiecției 3D curente (schelet de linii), export JSON al vârfurilor/muchiilor/fețelor 4D, un cod QR pentru vizualizarea curentă (adresa publică + hash al stării; generat local) și o foaie de stil prietenoasă cu tipărirea. 8 limbi de interfață (inclusiv maghiara); textele noi în FR/IT/ES/PT/DE/HU sunt traduse automat și nu au fost verificate de vorbitori nativi.
