@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hyper4d.chiuta.ro/sitemap.xml
