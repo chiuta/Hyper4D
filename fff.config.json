@@ -1,1 +1,19 @@
-{"exceptions":[{"rule":"i18n-parity","reason":"Falsă alarmă: cheile ui.btn.export*/qr/print și ui.toast.* se adaugă la rulare (blocul ro..de de după dicționarul principal, liniile 3768-3774), așa că toate cele 8 limbi sunt complete."}]}
+{
+ "exceptions": [
+  {
+   "rule": "i18n-parity",
+   "reason": "Falsă alarmă: cheile ui.btn.export*/qr/print și ui.toast.* se adaugă la rulare (blocul ro..de de după dicționarul principal, liniile 3768-3774), așa că toate cele 8 limbi sunt complete."
+  }
+ ],
+ "quality": {
+  "scores": {
+   "perf": 66,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 92
+  },
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2",
+  "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+ }
+}
